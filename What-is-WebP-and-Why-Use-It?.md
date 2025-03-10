@@ -26,5 +26,5 @@ The easiest way to convert images to WebP is by using [TypeIMG](https://typeimg.
 2. **Upload your images** (supports up to 50 at a time).  
 3. **Download optimized WebP files** with no quality loss.  
 
-➡ **Continue reading: [Best Practices for Image Optimization](#)**  
+➡ **Continue reading: [Best Practices for Image Optimization](https://github.com/TypeIMG/image-optimization-guide/wiki/Best-Practices-for-Image-Optimization)**  
 ➡ **Return to: [TypeIMG Overview](https://github.com/TypeIMG/image-optimization-guide/wiki/TypeIMG-Overview)**  
