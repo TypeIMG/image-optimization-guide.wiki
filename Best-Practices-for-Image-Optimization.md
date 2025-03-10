@@ -37,5 +37,5 @@ For websites handling **multiple images**, using an automated tool is essential.
 
 ## 🚀 Next Steps
 1. **[Return to Home Page](https://github.com/TypeIMG/image-optimization-guide/wiki)**  
-2. **[Read: How Image Compression Works](#)** *(Coming Soon)*  
+2. **[Read: How Image Compression Works](https://github.com/TypeIMG/image-optimization-guide/wiki/How-Image-Compression-Works)**
 3. **[Start optimizing images with TypeIMG](https://typeimg.com/)**  
