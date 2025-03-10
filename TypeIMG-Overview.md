@@ -14,7 +14,7 @@
 ## Why Image Optimization Matters?
 Optimized images **reduce website load time, improve Core Web Vitals, and enhance SEO rankings**. Learn more:  
 ➡ **[Best Practices for Image Optimization](https://github.com/TypeIMG/image-optimization-guide/wiki/Best-Practices-for-Image-Optimization)**  
-➡ **[How WebP Improves Website Speed](#)**  
-➡ **[Image Compression Techniques Explained](#)**  
+➡ **[How Image Compression Works](https://github.com/TypeIMG/image-optimization-guide/wiki/How-Image-Compression-Works)**  
+➡ **[Using TypeIMG for WebP Conversion](https://github.com/TypeIMG/image-optimization-guide/wiki/Using-TypeIMG-for-WebP-Conversion)**
 
 🚀 **Start optimizing your images now at [TypeIMG](https://typeimg.com/)!**
